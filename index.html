@@ -1,12 +1,18 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Sardar Store LLP | General Store & Trading</title>
+    <title>Sardar Store LLP | General Trading, Import & Export Pakistan</title>
 
-    <meta name="description" content="Sardar Store LLP - General trading, import & export, agricultural machinery, dairy farming, electrical & electronics, automotive, solar energy, food, garments and general merchandise.">
+    <meta name="description" content="Sardar Store LLP is a general trading, import and export business based in Nowshera, Pakistan. Explore automotive parts, solar energy, agricultural machinery, garments, construction materials, electronics and more.">
+
+    <meta name="keywords" content="Sardar Store LLP, Pakistan trading company, import export Pakistan, agricultural machinery, solar energy, automotive parts, construction materials, garments, general trading">
+
+    <meta name="author" content="Sardar Store LLP">
+    <meta name="theme-color" content="#0057b8">
 
     <style>
         * {
@@ -20,7 +26,11 @@
             font-family: Arial, Helvetica, sans-serif;
             background: #f5f8fc;
             color: #1f2937;
-            line-height: 1.6;
+            line-height: 1.7;
+        }
+
+        a {
+            -webkit-tap-highlight-color: transparent;
         }
 
         header {
@@ -39,16 +49,25 @@
             display: flex;
             justify-content: space-between;
             align-items: center;
+            gap: 20px;
         }
 
         .logo {
             font-size: 25px;
             font-weight: bold;
+            white-space: nowrap;
         }
 
         .tagline {
             font-size: 12px;
             opacity: 0.9;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            justify-content: center;
         }
 
         nav a {
@@ -71,7 +90,7 @@
         }
 
         .hero-content {
-            max-width: 900px;
+            max-width: 950px;
             margin: auto;
         }
 
@@ -86,8 +105,9 @@
         }
 
         .hero h1 {
-            font-size: 48px;
-            margin-bottom: 18px;
+            font-size: 46px;
+            line-height: 1.2;
+            margin-bottom: 20px;
         }
 
         .hero h1 span {
@@ -95,10 +115,10 @@
         }
 
         .hero p {
-            max-width: 800px;
+            max-width: 850px;
             margin: auto;
-            font-size: 18px;
-            opacity: 0.95;
+            font-size: 17px;
+            opacity: 0.96;
         }
 
         .buttons {
@@ -134,6 +154,7 @@
             max-width: 1200px;
             margin: auto;
             padding: 75px 20px;
+            scroll-margin-top: 100px;
         }
 
         .section-title {
@@ -159,14 +180,8 @@
             text-align: center;
         }
 
-        .about-box h3 {
-            color: #0057b8;
-            font-size: 25px;
-            margin-bottom: 15px;
-        }
-
         .about-box p {
-            max-width: 900px;
+            max-width: 950px;
             margin: auto;
             color: #4b5563;
         }
@@ -180,7 +195,7 @@
 
         .categories {
             display: grid;
-            grid-template-columns: repeat(4, 1fr);
+            grid-template-columns: repeat(4, minmax(0, 1fr));
             gap: 20px;
         }
 
@@ -216,7 +231,7 @@
 
         .business-grid {
             display: grid;
-            grid-template-columns: repeat(4, 1fr);
+            grid-template-columns: repeat(4, minmax(0, 1fr));
             gap: 20px;
         }
 
@@ -225,10 +240,17 @@
             color: white;
             padding: 30px 22px;
             border-radius: 16px;
+            transition: 0.3s;
+        }
+
+        .business-card:hover {
+            transform: translateY(-5px);
+            background: #064990;
         }
 
         .business-card h3 {
             margin-bottom: 10px;
+            font-size: 19px;
         }
 
         .business-card p {
@@ -264,6 +286,11 @@
         .contact-item a {
             color: #0057b8;
             text-decoration: none;
+            overflow-wrap: anywhere;
+        }
+
+        .contact-item a:hover {
+            text-decoration: underline;
         }
 
         .whatsapp {
@@ -274,6 +301,11 @@
             padding: 13px 22px;
             border-radius: 8px;
             font-weight: bold;
+            text-decoration: none;
+        }
+
+        .whatsapp:hover {
+            background: #12843d;
         }
 
         .business-profile {
@@ -288,7 +320,8 @@
         }
 
         .business-profile p {
-            margin-bottom: 8px;
+            margin-bottom: 12px;
+            font-size: 15px;
         }
 
         footer {
@@ -305,9 +338,9 @@
         footer p {
             font-size: 13px;
             opacity: 0.9;
+            margin-top: 5px;
         }
 
-        /* FLOATING WHATSAPP */
         .floating-whatsapp {
             position: fixed;
             right: 20px;
@@ -331,18 +364,14 @@
             transform: scale(1.08);
         }
 
-        @media (max-width: 900px) {
+        @media (max-width: 1000px) {
             .categories,
             .business-grid {
-                grid-template-columns: repeat(2, 1fr);
+                grid-template-columns: repeat(2, minmax(0, 1fr));
             }
 
             .hero h1 {
                 font-size: 38px;
-            }
-
-            .contact-box {
-                grid-template-columns: 1fr;
             }
         }
 
@@ -350,15 +379,19 @@
             .navbar {
                 flex-direction: column;
                 gap: 12px;
+                padding: 15px 10px;
+            }
+
+            .logo {
+                font-size: 24px;
             }
 
             nav {
-                text-align: center;
+                width: 100%;
             }
 
             nav a {
-                display: inline-block;
-                margin: 5px 7px;
+                margin: 5px 8px;
                 font-size: 13px;
             }
 
@@ -371,7 +404,11 @@
             }
 
             .hero p {
-                font-size: 16px;
+                font-size: 15px;
+            }
+
+            .badge {
+                font-size: 12px;
             }
 
             .categories,
@@ -389,7 +426,11 @@
 
             .about-box,
             .contact-box {
-                padding: 25px;
+                padding: 25px 20px;
+            }
+
+            .contact-box {
+                grid-template-columns: 1fr;
             }
 
             .floating-whatsapp {
@@ -397,30 +438,44 @@
                 bottom: 15px;
             }
         }
+
+        @media (prefers-reduced-motion: reduce) {
+            *,
+            *::before,
+            *::after {
+                scroll-behavior: auto !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
     </style>
 </head>
 
 <body>
 
+<!-- HEADER -->
 <header>
     <div class="navbar">
+
         <div>
             <div class="logo">Sardar Store LLP</div>
             <div class="tagline">A Trust Where Quality Matters</div>
         </div>
 
-        <nav>
+        <nav aria-label="Main navigation">
             <a href="#home">Home</a>
             <a href="#about">About</a>
             <a href="#categories">Categories</a>
             <a href="#business">Business</a>
             <a href="#contact">Contact</a>
         </nav>
+
     </div>
 </header>
 
 
+<!-- HOME / HERO -->
 <section class="hero" id="home">
+
     <div class="hero-content">
 
         <div class="badge">
@@ -432,13 +487,25 @@
         </h1>
 
         <p>
-            
-A trusted general trading and import-export business offering a diverse range of products, including automotive parts, electric vehicles, renewable energy products, solar panels, electrical equipment, agricultural machinery, tractors, construction machinery, construction materials, ceramics, ceramic tiles, sanitary ware, textiles, garments, footwear, food products, industrial machinery and general merchandise for local and international markets.
+            A trusted general trading and import-export business offering a diverse range of products, including automotive parts, electric vehicles, renewable energy products, solar panels, electrical equipment, agricultural machinery, tractors, construction machinery, construction materials, ceramics, ceramic tiles, sanitary ware, textiles, garments, footwear, food products, industrial machinery and general merchandise for local and international markets.
+        </p>
 
+        <div class="buttons">
+            <a href="#about" class="btn btn-white">
+                Discover Our Company
+            </a>
+
+            <a href="#contact" class="btn btn-outline">
+                Contact Us
+            </a>
         </div>
 
-    
+    </div>
 
+</section>
+
+
+<!-- ABOUT -->
 <section id="about">
 
     <div class="section-title">
@@ -448,10 +515,10 @@ A trusted general trading and import-export business offering a diverse range of
 
     <div class="about-box">
 
-        <h3>Sardar Store LLP</h3>
-
         <p>
-            Sardar Store LLP is a general trading, import and export business based in Nowshera, Khyber Pakhtunkhwa, Pakistan. The company is engaged in importing, exporting, buying, selling, wholesaling, retailing, distributing, supplying and marketing a wide range of products, including automotive parts, accessories, tyres, lubricants, electric vehicles (EVs), EV charging infrastructure, renewable energy products, solar PV systems, solar panels, inverters, batteries, energy storage solutions, electrical and electronic equipment, electrical appliances, hardware, tools, industrial machinery, agricultural machinery and equipment, tractors, agricultural products, dairy farming solutions, construction machinery, construction materials, ceramics, ceramic tiles, sanitary ware, textiles, fabrics, garments, apparel, footwear, fashion accessories, food items, beverages, processed and packaged foods, household products, medical and healthcare equipment, consumer goods and general merchandise for local and international markets.
+            Sardar Store LLP is a general trading, import and export business based in Nowshera, Khyber Pakhtunkhwa, Pakistan. The company is engaged in importing, exporting, buying, selling, wholesaling, retailing, distributing, supplying and marketing a wide range of products.
+
+            Our product portfolio includes automotive parts, accessories, tyres, lubricants, electric vehicles (EVs), EV charging infrastructure, renewable energy products, solar PV systems, solar panels, inverters, batteries, energy storage solutions, electrical and electronic equipment, electrical appliances, hardware, tools, industrial machinery, agricultural machinery and equipment, tractors, agricultural products, dairy farming solutions, construction machinery, construction materials, ceramics, ceramic tiles, sanitary ware, textiles, fabrics, garments, apparel, footwear, fashion accessories, food items, beverages, processed and packaged foods, household products, medical and healthcare equipment, consumer goods and general merchandise for local and international markets.
         </p>
 
         <p class="highlight">
@@ -463,11 +530,12 @@ A trusted general trading and import-export business offering a diverse range of
 </section>
 
 
+<!-- PRODUCT CATEGORIES -->
 <section id="categories">
 
     <div class="section-title">
         <h2>Our Product & Business Categories</h2>
-        <p>Different products and trading areas under Sardar Store LLP</p>
+        <p>Explore our diverse product and trading areas</p>
     </div>
 
     <div class="categories">
@@ -475,7 +543,7 @@ A trusted general trading and import-export business offering a diverse range of
         <div class="card">
             <div class="card-icon">👕</div>
             <h3>Garments & Fashion</h3>
-            <p>Clothing and fashion products.</p>
+            <p>Clothing, apparel and fashion products.</p>
         </div>
 
         <div class="card">
@@ -493,7 +561,7 @@ A trusted general trading and import-export business offering a diverse range of
         <div class="card">
             <div class="card-icon">👜</div>
             <h3>Bags, Belts & Accessories</h3>
-            <p>Everyday fashion and lifestyle accessories.</p>
+            <p>Fashion, everyday and lifestyle accessories.</p>
         </div>
 
         <div class="card">
@@ -505,7 +573,7 @@ A trusted general trading and import-export business offering a diverse range of
         <div class="card">
             <div class="card-icon">🚗</div>
             <h3>Automotive & Auto Parts</h3>
-            <p>Automotive products, parts and accessories.</p>
+            <p>Automotive products, spare parts, tyres and accessories.</p>
         </div>
 
         <div class="card">
@@ -516,8 +584,8 @@ A trusted general trading and import-export business offering a diverse range of
 
         <div class="card">
             <div class="card-icon">🚜</div>
-            <h3>Agricultural Machinery & Equipment</h3>
-            <p>Agricultural machinery, farm equipment and related supplies.</p>
+            <h3>Agricultural Machinery</h3>
+            <p>Agricultural machinery, tractors, farm equipment and supplies.</p>
         </div>
 
         <div class="card">
@@ -529,13 +597,13 @@ A trusted general trading and import-export business offering a diverse range of
         <div class="card">
             <div class="card-icon">🛒</div>
             <h3>Food & Grocery</h3>
-            <p>Food products, grocery and general food items.</p>
+            <p>Food products, groceries and general food items.</p>
         </div>
 
         <div class="card">
             <div class="card-icon">☀️</div>
-            <h3>Solar & Energy</h3>
-            <p>Solar PV, energy equipment and related solutions.</p>
+            <h3>Solar & Renewable Energy</h3>
+            <p>Solar PV systems, panels, inverters, batteries and energy solutions.</p>
         </div>
 
         <div class="card">
@@ -568,56 +636,65 @@ A trusted general trading and import-export business offering a diverse range of
             <p>International sourcing and trading opportunities.</p>
         </div>
 
-    </div> <div class="card">
-    <div class="card-icon">🏗️</div>
-    <h3>Construction Materials</h3>
-    <p>Cement, steel, bricks and construction supplies.</p>
-</div>
+        <div class="card">
+            <div class="card-icon">🏗️</div>
+            <h3>Construction Materials</h3>
+            <p>Cement, steel, bricks and construction supplies.</p>
+        </div>
 
-<div class="card">
-    <div class="card-icon">🏠</div>
-    <h3>Ceramic & Porcelain Tiles</h3>
-    <p>Floor tiles, wall tiles and premium ceramic products.</p>
-</div>
+        <div class="card">
+            <div class="card-icon">🏠</div>
+            <h3>Ceramic & Porcelain Tiles</h3>
+            <p>Floor tiles, wall tiles and ceramic products.</p>
+        </div>
 
-<div class="card">
-    <div class="card-icon">🚿</div>
-    <h3>Sanitary Fittings</h3>
-    <p>Bathroom fittings, wash basins and sanitary products.</p>
-</div>
+        <div class="card">
+            <div class="card-icon">🚿</div>
+            <h3>Sanitary Fittings</h3>
+            <p>Bathroom fittings, wash basins and sanitary products.</p>
+        </div>
 
-<div class="card">
-    <div class="card-icon">🎨</div>
-    <h3>Paints & Chemicals</h3>
-    <p>Paints, coatings and construction chemicals.</p>
-</div>
+        <div class="card">
+            <div class="card-icon">🎨</div>
+            <h3>Paints & Chemicals</h3>
+            <p>Paints, coatings and construction chemicals.</p>
+        </div>
 
-<div class="card">
-    <div class="card-icon">🔧</div>
-    <h3>Plumbing & Pipes</h3>
-    <p>PVC pipes, water fittings and plumbing supplies.</p>
-</div>
+        <div class="card">
+            <div class="card-icon">🔩</div>
+            <h3>Plumbing & Pipes</h3>
+            <p>PVC pipes, water fittings and plumbing supplies.</p>
+        </div>
 
-<div class="card">
-    <div class="card-icon">🚪</div>
-    <h3>Doors, Windows & Glass</h3>
-    <p>Doors, windows, glass and architectural accessories.</p>
-</div>
+        <div class="card">
+            <div class="card-icon">🚪</div>
+            <h3>Doors, Windows & Glass</h3>
+            <p>Doors, windows, glass and architectural accessories.</p>
+        </div>
 
-<div class="card">
-    <div class="card-icon">🪑</div>
-    <h3>Furniture & Home Décor</h3>
-    <p>Furniture, home accessories and interior products.</p>
-</div>
+        <div class="card">
+            <div class="card-icon">🪑</div>
+            <h3>Furniture & Home Décor</h3>
+            <p>Furniture, home accessories and interior products.</p>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">🏥</div>
+            <h3>Medical & Healthcare Equipment</h3>
+            <p>Medical equipment, healthcare supplies and related products.</p>
+        </div>
+
+    </div>
 
 </section>
 
 
+<!-- BUSINESS AREAS -->
 <section id="business">
 
     <div class="section-title">
         <h2>Our Business Areas</h2>
-        <p>Trading activities and product areas of Sardar Store LLP</p>
+        <p>Trading activities and business operations of Sardar Store LLP</p>
     </div>
 
     <div class="business-grid">
@@ -641,8 +718,8 @@ A trusted general trading and import-export business offering a diverse range of
         <div class="business-card">
             <h3>🚜 Agriculture & Dairy</h3>
             <p>
-                Agricultural machinery and equipment, farming supplies
-                and dairy farming related products.
+                Agricultural machinery, farming equipment,
+                agricultural supplies and dairy farming products.
             </p>
         </div>
 
@@ -654,11 +731,44 @@ A trusted general trading and import-export business offering a diverse range of
             </p>
         </div>
 
+        <div class="business-card">
+            <h3>🏗️ Construction & Building</h3>
+            <p>
+                Construction materials, ceramic tiles, sanitary ware,
+                plumbing products and building supplies.
+            </p>
+        </div>
+
+        <div class="business-card">
+            <h3>👕 Textiles & Lifestyle</h3>
+            <p>
+                Textiles, fabrics, garments, footwear,
+                fashion accessories and household products.
+            </p>
+        </div>
+
+        <div class="business-card">
+            <h3>🛒 Consumer Goods</h3>
+            <p>
+                Food products, beverages, grocery items,
+                packaged foods and general merchandise.
+            </p>
+        </div>
+
+        <div class="business-card">
+            <h3>🤝 Distribution & Supply</h3>
+            <p>
+                Wholesale supply, retail distribution,
+                product marketing and business partnerships.
+            </p>
+        </div>
+
     </div>
 
 </section>
 
 
+<!-- CONTACT -->
 <section id="contact">
 
     <div class="section-title">
@@ -673,7 +783,7 @@ A trusted general trading and import-export business offering a diverse range of
             <h3>Business Information</h3>
 
             <div class="contact-item">
-                <strong>Business</strong>
+                <strong>Business Name</strong>
                 Sardar Store LLP
             </div>
 
@@ -692,16 +802,18 @@ A trusted general trading and import-export business offering a diverse range of
 
             <div class="contact-item">
                 <strong>WhatsApp</strong>
-                <a href="https://wa.me/923259042606" target="_blank">
+                <a href="https://wa.me/923259042606"
+                   target="_blank"
+                   rel="noopener noreferrer">
                     +92 325 9042606
                 </a>
             </div>
 
-            <a
-                class="whatsapp"
-                href="https://wa.me/923259042606"
-                target="_blank">
-                💬 Contact us on WhatsApp
+            <a class="whatsapp"
+               href="https://wa.me/923259042606"
+               target="_blank"
+               rel="noopener noreferrer">
+                💬 Contact Us on WhatsApp
             </a>
 
         </div>
@@ -712,24 +824,30 @@ A trusted general trading and import-export business offering a diverse range of
             <h3>Business Profile</h3>
 
             <p>
-                <strong>Nature of Business:</strong>
-                General Trading
+                <strong>Nature of Business:</strong><br>
+                General Trading, Import & Export
             </p>
 
             <p>
-                <strong>Main Activities:</strong>
+                <strong>Main Activities:</strong><br>
                 Importing, exporting, buying, selling,
                 wholesaling, retailing, distributing,
                 supplying and marketing.
             </p>
 
             <p>
-                <strong>Product Areas:</strong>
-                Agricultural products, machinery, equipment,
-                electrical products, electronics, automotive
-                products, garments, footwear, food items,
-                solar energy, industrial machinery and
-                Agricultural products, machinery, electrical products, electronics, automotive products, garments, footwear, food products, solar energy, industrial machinery, general merchandise, construction materials, ceramic tiles, sanitaryware, bathroom fittings, and building materials.
+                <strong>Product Areas:</strong><br>
+                Agricultural products, machinery, electrical
+                equipment, electronics, automotive products,
+                garments, footwear, food products, solar energy,
+                industrial machinery, construction materials,
+                ceramic tiles, sanitary ware, bathroom fittings,
+                building materials and general merchandise.
+            </p>
+
+            <p>
+                <strong>Business Location:</strong><br>
+                Nowshera, Khyber Pakhtunkhwa, Pakistan
             </p>
 
         </div>
@@ -739,6 +857,7 @@ A trusted general trading and import-export business offering a diverse range of
 </section>
 
 
+<!-- FOOTER -->
 <footer>
 
     <h3>Sardar Store LLP</h3>
@@ -761,6 +880,7 @@ A trusted general trading and import-export business offering a diverse range of
     class="floating-whatsapp"
     href="https://wa.me/923259042606"
     target="_blank"
+    rel="noopener noreferrer"
     aria-label="Contact Sardar Store LLP on WhatsApp">
     💬
 </a>
